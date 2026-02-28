@@ -1,0 +1,15 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+@theme {
+	--color-cream: #faf8f5;
+	--color-charcoal: #1a1a1a;
+	--color-slate: #4a5568;
+	--color-amber: #b8860b;
+}
+
+body {
+	background-color: var(--color-cream);
+	font-family: 'DM Sans', system-ui, sans-serif;
+	color: var(--color-charcoal);
+}
